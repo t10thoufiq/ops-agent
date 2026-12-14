@@ -1,0 +1,8 @@
+.env 
+.venv/
+__pycache__/
+data/chroma/
+data/company.db
+output.txt
+report.txt
+results*.txt
