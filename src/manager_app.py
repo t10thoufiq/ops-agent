@@ -5,7 +5,7 @@ import streamlit as st
 from dotenv import load_dotenv
 
 load_dotenv()
-API = "http://127.0.0.1:8000"
+API = os.getenv("BACKEND_URL", "http://127.0.0.1:8000")
 HEADERS = {"x-manager-key": os.getenv("MANAGER_API_KEY", "")}
 
 st.set_page_config(page_title="Manager approvals")

@@ -5,7 +5,7 @@ import streamlit as st
 from dotenv import load_dotenv
 
 load_dotenv()
-API_URL = "http://127.0.0.1:8000/investigate"
+API_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8000") + "/investigate"
 API_KEY = os.getenv("APP_API_KEY", "")
 
 st.set_page_config(page_title="Ops Agent")
